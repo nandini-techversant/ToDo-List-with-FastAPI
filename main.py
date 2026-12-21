@@ -5,7 +5,7 @@ from sqlalchemy.orm import Session
 import models
 import schemas
 
-# new cupdated
+# new change
 
 # Create the database
 Base.metadata.create_all(engine)
